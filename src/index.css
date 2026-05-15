@@ -1,0 +1,19 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --teal: #0D9488;
+  --teal-d: #0F766E;
+  --teal-dd: #134E4A;
+  --teal-l: #CCFBF1;
+  --teal-ll: #F0FDFA;
+  --dark: #0F172A;
+  --mid: #475569;
+  --light: #94A3B8;
+  --bg: #F8FAFC;
+  --white: #FFFFFF;
+  --sh: 0 4px 24px rgba(15,23,42,.08);
+  --sh2: 0 16px 48px rgba(15,23,42,.14);
+  --r: 16px;
+}
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--dark); }
+a { text-decoration: none; }
